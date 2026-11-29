@@ -46,6 +46,20 @@ Proof. For a fixed x the events "x has a neighbor in C_i", i = 1, ..., s, depend
 
 Take s = floor(sqrt(n / (1 + k))) and m = n - s^2 >= k s^2. Choose delta and delta' small enough that (1 - delta) gamma_s k / (1 + k) > c and (1 - delta') q_s s / sqrt(n) > C for large n; this is possible because gamma_s tends to e^(-lambda). The failure probability is at most exp(s ln s - delta^2 gamma_s k s^2 / 2) + n exp(-delta'^2 q_s s / 2), which tends to 0. For a good outcome, every MIS has more than (1 - delta) gamma_s m >= cn vertices by Lemma 3, and tau(H) > min((1 - delta') q_s s, s - 1) >= C sqrt(n) by Lemmas 2 and 4. Let G be the complement of H.
 
+## An explicit version (no randomness, exact transversal number)
+
+Let q be a prime power, 1 <= K <= q - 1, S a set of K elements of the field F_q, and k >= 1. The graph H(q, K, k) has K disjoint cliques C_t = {t} x F_q for t in S, and an independent set R made of k copies of F_q^2; the vertex (u, v) of each copy is adjacent to (t, u + vt) for every t in S, and there are no other edges. It has n = Kq + kq^2 vertices.
+
+**Theorem E.** (a) Every MIS of H(q, K, k) has at least k (q - 1)(q + 1 - K) vertices. (b) tau(H(q, K, k)) = K + 1.
+
+Proof of (a). Lemma 1 holds for this graph (its proof uses only that the C_t are cliques and that R is independent with all its neighbors in the cliques), and as in the proof of Lemma 3 it suffices to bound R minus N(J) for a full transversal J, that is, for a function a from S to F_q with J = {(t, a(t))}. In each copy, R minus N(J) is the set of (u, v) with u + vt different from a(t) for all t in S. Identify (u, v) with the non-vertical line L: y = u + vt of the plane F_q^2 and let N_L be the number of the K points (t, a(t)) on L; the claim is that at least (q - 1)(q + 1 - K) of the q^2 non-vertical lines have N_L = 0. Each point lies on q non-vertical lines, so the sum of N_L is Kq. Two of the points have different first coordinates and so lie on exactly one common non-vertical line, hence the sum of N_L (N_L - 1) is K(K - 1). Therefore the sum of (N_L - 1)(N_L - 2) equals K(K - 1) - 2Kq + 2q^2. A line with N_L = 0 contributes 2 to this sum and a line with N_L in {1, 2} contributes 0. For 3 <= N_L <= K we have (N_L - 1)(N_L - 2) <= N_L (N_L - 1)(K - 2)/K, so the lines with N_L >= 3 contribute at most (K - 2)(K - 1) in total. Hence twice the number of lines with N_L = 0 is at least K(K - 1) - 2Kq + 2q^2 - (K - 1)(K - 2) = 2(q^2 - Kq + K - 1) = 2(q - 1)(q + 1 - K).
+
+Proof of (b). Every vertex of R has exactly one neighbor in each clique, so sigma = K in Lemma 2, whose proof needs only that at most (clique size - 1) vertices of T lie in the cliques; with cliques of size q and K <= q - 1 it gives tau >= K + 1. Conversely the closed neighborhood of a vertex of R has K + 1 vertices and meets every MIS.
+
+**Consequence.** With k = 1 and K = (q + 1)/2 for odd q: n = (3q^2 + q)/2, every MIS has at least (q^2 - 1)/2 = (1/3 - O(1/q)) n vertices, and tau = (q + 3)/2, about sqrt(n/6). For a general c < 1 take K about kappa q with kappa < 1 - c and k large: the smallest MIS is about (1 - kappa) k q^2 >= cn and tau is about kappa sqrt(n/(k + kappa)).
+
+Check by the checking model: the line count was confirmed by brute force over all functions a for q = 3, 5 (all K, all S) and q = 7 (all K); the minimum is exactly (q - 1)(q + 1 - K) in every case. The finding agent also computed all MIS and exact tau by SAT for (q, K) = (5, 3), (5, 4), (7, 3), (7, 4).
+
 ## Why this construction stops at sqrt(n)
 
 For x in R, the closed neighborhood of x meets every MIS, and all neighbors of x lie in B, so tau(H) <= 1 + min over x of |N(x)|, which is about lambda s. So tau(H) is of order sqrt(n) for this family. Any construction made of a core plus an independent reservoir is capped near sqrt(n log n) for the same reason.
