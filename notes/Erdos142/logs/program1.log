@@ -1,0 +1,155 @@
+RESULT k=6 n=148 t=96 NONE nodes=10065654814 solutions=0 secs=1099.99 job=0/240 depth=20 subtrees=135186 job2=23/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=10131661092 solutions=0 secs=1173.93 job=30/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=10132260917 solutions=0 secs=1169.52 job=28/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=1015792063 solutions=0 secs=229.39 job=0/240 depth=20 subtrees=135186 job2=20/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=10211116320 solutions=0 secs=1173.04 job=225/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=1021297913 solutions=0 secs=239.09 job=190/240 depth=20 subtrees=135186 job2=0/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=10246442825 solutions=0 secs=1110.36 job=0/240 depth=20 subtrees=135186 job2=3/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=1024985550 solutions=0 secs=234.15 job=190/240 depth=20 subtrees=135186 job2=16/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=10256435590 solutions=0 secs=1185.75 job=208/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=10369463243 solutions=0 secs=1199.42 job=165/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=10428752633 solutions=0 secs=1212.19 job=238/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=10567410527 solutions=0 secs=2163.00 job=237/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=11018746669 solutions=0 secs=1627.97 job=190/240 depth=20 subtrees=135186 job2=14/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=11292253928 solutions=0 secs=1302.56 job=179/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=1182284818 solutions=0 secs=276.30 job=0/240 depth=20 subtrees=135186 job2=26/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=1196293050 solutions=0 secs=134.78 job=0/240 depth=20 subtrees=135186 job2=13/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=12100576534 solutions=0 secs=1388.20 job=10/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=1236320667 solutions=0 secs=276.27 job=0/240 depth=20 subtrees=135186 job2=2/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=12430480423 solutions=0 secs=1423.47 job=45/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=124431741685 solutions=0 secs=44604.95 job=13/15 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=1247807243 solutions=0 secs=138.22 job=0/240 depth=20 subtrees=135186 job2=5/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=1252442203 solutions=0 secs=279.42 job=0/240 depth=20 subtrees=135186 job2=0/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=12580854642 solutions=0 secs=1347.23 job=0/240 depth=20 subtrees=135186 job2=11/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=12859474545 solutions=0 secs=1475.32 job=43/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=129808881884 solutions=0 secs=47118.51 job=9/15 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=13057040421 solutions=0 secs=1498.56 job=210/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=1320549262 solutions=0 secs=297.35 job=0/240 depth=20 subtrees=135186 job2=24/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=1356388528 solutions=0 secs=304.60 job=190/240 depth=20 subtrees=135186 job2=8/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=13958908743 solutions=0 secs=3249.26 job=12/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=14128448850 solutions=0 secs=1505.64 job=0/240 depth=20 subtrees=135186 job2=1/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=142096961129 solutions=0 secs=51050.85 job=7/15 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=14281992435 solutions=0 secs=1634.77 job=75/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=14323871346 solutions=0 secs=1641.83 job=205/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=1435942029 solutions=0 secs=305.52 job=190/240 depth=20 subtrees=135186 job2=24/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=144150677275 solutions=0 secs=52079.59 job=6/15 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=144298304778 solutions=0 secs=52121.20 job=11/15 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=1443141728 solutions=0 secs=323.35 job=0/240 depth=20 subtrees=135186 job2=10/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=14479099500 solutions=0 secs=3355.83 job=162/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=14517357443 solutions=0 secs=1662.33 job=119/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=14758567720 solutions=0 secs=1553.82 job=0/240 depth=20 subtrees=135186 job2=17/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=15000430922 solutions=0 secs=2013.03 job=190/240 depth=20 subtrees=135186 job2=2/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=152024417679 solutions=0 secs=54381.10 job=5/15 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=15525963980 solutions=0 secs=3304.28 job=207/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=15911456102 solutions=0 secs=1827.64 job=134/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=160827177429 solutions=0 secs=58217.75 job=2/15 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=161234116702 solutions=0 secs=58185.08 job=8/15 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=161449536705 solutions=0 secs=57601.38 job=3/15 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=1620629201 solutions=0 secs=361.01 job=0/240 depth=20 subtrees=135186 job2=4/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=16343645627 solutions=0 secs=3640.58 job=132/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=165384247758 solutions=0 secs=58949.53 job=4/15 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=1656687048 solutions=0 secs=180.41 job=190/240 depth=20 subtrees=135186 job2=23/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=16602010401 solutions=0 secs=3771.36 job=117/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=1660255480 solutions=0 secs=182.71 job=190/240 depth=20 subtrees=135186 job2=27/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=1698347554 solutions=0 secs=184.83 job=190/240 depth=20 subtrees=135186 job2=25/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=1714424152 solutions=0 secs=188.80 job=190/240 depth=20 subtrees=135186 job2=9/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=17761923998 solutions=0 secs=3917.87 job=57/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=178294565693 solutions=0 secs=63513.33 job=1/15 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=18785742654 solutions=0 secs=4265.42 job=72/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=1934879662 solutions=0 secs=215.36 job=0/240 depth=20 subtrees=135186 job2=27/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=19373299749 solutions=0 secs=2212.64 job=130/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=198101333694 solutions=0 secs=69250.61 job=12/15 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=2020373258 solutions=0 secs=224.38 job=0/240 depth=20 subtrees=135186 job2=15/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=20621055395 solutions=0 secs=2336.62 job=175/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=21064017120 solutions=0 secs=4701.41 job=192/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=2242902736 solutions=0 secs=461.74 job=190/240 depth=20 subtrees=135186 job2=20/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=2263688040 solutions=0 secs=507.72 job=0/240 depth=20 subtrees=135186 job2=18/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=2276391263 solutions=0 secs=513.52 job=0/240 depth=20 subtrees=135186 job2=12/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=230805818407 solutions=0 secs=79322.75 job=10/15 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=23665934700 solutions=0 secs=2685.95 job=194/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=23770929730 solutions=0 secs=2690.31 job=74/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=2660171245 solutions=0 secs=293.38 job=0/240 depth=20 subtrees=135186 job2=19/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=27527925033 solutions=0 secs=3119.21 job=29/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=2862280569 solutions=0 secs=642.89 job=190/240 depth=20 subtrees=135186 job2=4/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=300650447 solutions=0 secs=34.95 job=190/240 depth=20 subtrees=135186 job2=7/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=335121643 solutions=0 secs=38.70 job=190/240 depth=20 subtrees=135186 job2=1/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=34587105670 solutions=0 secs=3889.84 job=164/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=3605178044 solutions=0 secs=393.64 job=190/240 depth=20 subtrees=135186 job2=11/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=3873027466 solutions=0 secs=458.25 job=160/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=4112371208 solutions=0 secs=490.12 job=105/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=4140453621 solutions=0 secs=492.71 job=103/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=4263246130 solutions=0 secs=850.28 job=190/240 depth=20 subtrees=135186 job2=30/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=4321254580 solutions=0 secs=511.66 job=100/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=432581485 solutions=0 secs=49.47 job=190/240 depth=20 subtrees=135186 job2=13/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=432866182 solutions=0 secs=49.50 job=190/240 depth=20 subtrees=135186 job2=5/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=440605597 solutions=0 secs=50.30 job=190/240 depth=20 subtrees=135186 job2=21/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=4547939772 solutions=0 secs=503.98 job=0/240 depth=20 subtrees=135186 job2=7/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=464608121 solutions=0 secs=52.68 job=190/240 depth=20 subtrees=135186 job2=19/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=4657206114 solutions=0 secs=553.31 job=89/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=474733376 solutions=0 secs=54.02 job=190/240 depth=20 subtrees=135186 job2=3/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=4800285715 solutions=0 secs=567.15 job=148/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=4818458470 solutions=0 secs=1044.94 job=190/240 depth=20 subtrees=135186 job2=12/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=490057723 solutions=0 secs=114.02 job=0/240 depth=20 subtrees=135186 job2=28/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=492616118 solutions=0 secs=56.12 job=190/240 depth=20 subtrees=135186 job2=17/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=4984929371 solutions=0 secs=589.31 job=70/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=522650645 solutions=0 secs=125.26 job=190/240 depth=20 subtrees=135186 job2=10/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=5304527220 solutions=0 secs=627.59 job=120/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=5367732387 solutions=0 secs=630.03 job=145/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=538922777 solutions=0 secs=60.99 job=190/240 depth=20 subtrees=135186 job2=31/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=5582141143 solutions=0 secs=658.09 job=149/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=5641380339 solutions=0 secs=665.74 job=224/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=5711244181 solutions=0 secs=678.35 job=178/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=5789690954 solutions=0 secs=682.82 job=223/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=5809800721 solutions=0 secs=1458.22 job=27/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=594623904 solutions=0 secs=67.41 job=0/240 depth=20 subtrees=135186 job2=29/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=6030818227 solutions=0 secs=706.75 job=85/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=627111276 solutions=0 secs=143.43 job=0/240 depth=20 subtrees=135186 job2=22/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=6319468518 solutions=0 secs=743.35 job=88/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=636792922 solutions=0 secs=71.32 job=190/240 depth=20 subtrees=135186 job2=29/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=6461285479 solutions=0 secs=752.24 job=90/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=6514655122 solutions=0 secs=1151.63 job=190/240 depth=20 subtrees=135186 job2=6/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=6660213082 solutions=0 secs=1578.88 job=87/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=6663757698 solutions=0 secs=787.92 job=239/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=6692810801 solutions=0 secs=784.61 job=55/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=6746965838 solutions=0 secs=792.08 job=193/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=6810497710 solutions=0 secs=797.38 job=60/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=6825343050 solutions=0 secs=802.56 job=209/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=6956198390 solutions=0 secs=1293.01 job=190/240 depth=20 subtrees=135186 job2=18/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=6959794661 solutions=0 secs=819.73 job=133/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=7002117685 solutions=0 secs=769.20 job=0/240 depth=20 subtrees=135186 job2=31/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=7051616173 solutions=0 secs=757.79 job=0/240 depth=20 subtrees=135186 job2=9/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=7147856230 solutions=0 secs=1692.25 job=42/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=7148503431 solutions=0 secs=837.61 job=104/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=7158538845 solutions=0 secs=784.10 job=0/240 depth=20 subtrees=135186 job2=25/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=7307305267 solutions=0 secs=849.65 job=150/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=735697634 solutions=0 secs=168.41 job=190/240 depth=20 subtrees=135186 job2=26/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=7538761626 solutions=0 secs=882.74 job=58/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=7547290936 solutions=0 secs=1787.94 job=147/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=7564098970 solutions=0 secs=1398.73 job=0/240 depth=20 subtrees=135186 job2=6/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=7576237612 solutions=0 secs=1242.75 job=190/240 depth=20 subtrees=135186 job2=28/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=7577151235 solutions=0 secs=883.97 job=25/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=7636713439 solutions=0 secs=1446.95 job=0/240 depth=20 subtrees=135186 job2=14/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=7644812632 solutions=0 secs=899.81 job=14/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=7668014151 solutions=0 secs=888.37 job=115/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=7678990021 solutions=0 secs=898.87 job=44/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=7719230762 solutions=0 secs=903.73 job=195/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=7721991338 solutions=0 secs=904.53 job=118/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=7735511626 solutions=0 secs=1850.71 job=102/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=7871912294 solutions=0 secs=916.70 job=163/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=789059996 solutions=0 secs=87.85 job=0/240 depth=20 subtrees=135186 job2=21/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=800731998 solutions=0 secs=89.23 job=190/240 depth=20 subtrees=135186 job2=15/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=8208224817 solutions=0 secs=959.36 job=235/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=8380411524 solutions=0 secs=1380.11 job=190/240 depth=20 subtrees=135186 job2=22/32 depth2=30 subtrees2=103586
+RESULT k=6 n=148 t=96 NONE nodes=8422258631 solutions=0 secs=983.26 job=59/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=8449981609 solutions=0 secs=981.19 job=15/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=8457328743 solutions=0 secs=987.66 job=73/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=8514807408 solutions=0 secs=990.41 job=135/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=8519881418 solutions=0 secs=1789.31 job=222/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=854120508 solutions=0 secs=192.54 job=0/240 depth=20 subtrees=135186 job2=30/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=8624089932 solutions=0 secs=1004.56 job=220/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=8699114036 solutions=0 secs=1018.07 job=13/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=8920838577 solutions=0 secs=1038.77 job=180/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=939318266 solutions=0 secs=215.20 job=0/240 depth=20 subtrees=135186 job2=8/32 depth2=30 subtrees2=103649
+RESULT k=6 n=148 t=96 NONE nodes=9594250656 solutions=0 secs=2182.31 job=177/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=9635948717 solutions=0 secs=1110.24 job=40/240 depth=20 subtrees=135186
+RESULT k=6 n=148 t=96 NONE nodes=986953350 solutions=0 secs=227.91 job=0/240 depth=20 subtrees=135186 job2=16/32 depth2=30 subtrees2=103649
