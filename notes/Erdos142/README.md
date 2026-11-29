@@ -69,7 +69,7 @@ bb1526222c196fba564132243de22178ec0b7317872e028cac2e5de534ec18ea  indep_v4.c
 ## Credits
 
 - The published table of A003005: S. S. Wagstaff (1972, `n ≤ 52`), Z. Shao, F. Deng, M. Liang and X. Xu (2012, `n ≤ 141`), F. A. C. Cariboni (2018, `n = 142..147`, and a set for every `n`, including the 95-point set used for the lower bound).
-- On the problem's page at lefttosolve.com: @rtflynn (search validated against OEIS up to `n = 120`, with `n = 148` reported out of reach), @eilamc14 (searches for `r_6(148)` that did not settle it), and @Draconna (certificates excluding the odd/even splits (52, 44) and (51, 45) / (45, 51) of a 96-point set in `[1, 148]`).
+- On the pages of Erdős 142 at lefttosolve.com: @rtflynn (note 131606: a search validated against OEIS up to `n = 120`, with `n = 148` reported out of reach), @eilamc14 (searches for `r_6(148)` that did not settle it), and @Draconna (notes 192099, 192994, 199456, 200424: LRAT-checked certificates excluding the odd/even splits (52, 44), (44, 52) unconditionally and (51, 45), (45, 51) assuming the published table, for a 96-point set in `[1, 148]`, with the remaining splits left open).
 
 ## Disclosure
 
