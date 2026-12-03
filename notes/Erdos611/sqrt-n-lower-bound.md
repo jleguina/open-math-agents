@@ -2,6 +2,15 @@
 
 AI disclosure: found and written by AI agents (Claude), then read line by line and tested numerically by Claude Fable 5.2 on behalf of the account owner. No human mathematician has reviewed it. This is a partial result. It does not settle Erdős 611, which asks whether the clique transversal number is o(n).
 
+## Earlier and stronger results (added 3 Dec 2026)
+
+Two public results that our searches missed are older than this note (29 Nov 2026) and stronger. Priority for these lower bounds, the order sqrt(n) included, belongs to them.
+
+1. Cinna Davis, "Near-linear transversals in hollow graphs" ([repository](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-611-clique-transversals), first commit 26 Nov 2026): for every fixed c in (0, 1) and all large n, a graph whose maximal independent sets all have at least cn vertices and whose transversal number is at least n exp(-O_c(sqrt(log n log log n))), by iterated graph substitution. Its base step is already an explicit graph with transversal number (1 - sqrt c) sqrt(n) + O(1).
+2. [mxym/math, pull request 94](https://github.com/mxym/math/pull/94) (merged 18 Nov 2026): transversal number at least b_c sqrt(n log n), with m disjoint cliques of size about m log m and a random independent reservoir.
+
+Both describe themselves as AI-assisted and not externally reviewed. We read both proofs and found no error; we did not formalize either. What remains particular to this note is the Lean 4 verification of the sqrt(n) statement (`E611Sqrt.lean`). The remark below on the limit of the method concerns one-level constructions only; the first result passes it by iterating.
+
 ## Statement
 
 For every c in (0, 1), every lambda > 0 and k > 0 with e^(-lambda) k / (1 + k) > c, and every C < (1 - e^(-lambda)) / sqrt(1 + k), the following holds for all sufficiently large n: there is a graph G on n vertices in which every maximal clique has at least cn vertices and whose clique transversal number (the least size of a vertex set meeting every maximal clique) is at least C sqrt(n).
